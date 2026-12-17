@@ -13,6 +13,9 @@ geometry and its habitual orientation are learned from the recorded detections, 
 angular deviation from the habitual pose of its slot. The prototype is intended as a **screening tool with human
 review**, not as an automatic enforcement system.
 
+The repository originates from the undergraduate thesis project (Computer Science Engineering, Universidad del Azuay);
+it has been reorganised and documented so that it matches the terminology and the parameters of the manuscript.
+
 ## 1. Method in brief
 
 | Stage | Purpose | Module | Manuscript |

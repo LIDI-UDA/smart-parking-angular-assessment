@@ -1,0 +1,16 @@
+# Global defaults for new datasets/workspaces.
+# Each workspace can override these values in workspaces/<cam>/config/pipeline.yaml
+
+clustering:
+  cars:
+    dbscan:
+      scale_x: 13.8
+      scale_y: 155.0
+      eps: 1.45
+      min_samples: 35
+      outlier_std_factor: 2.0
+
+  plates:
+    dbscan:
+      eps: 75.0
+      min_samples: 10

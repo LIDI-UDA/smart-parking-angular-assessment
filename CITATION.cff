@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript."
+title: "Vision-Based Automated Detection and Angular Assessment of Parking Violations in Smart University Campuses (code)"
+type: software
+authors:
+  - family-names: "Juca Salinas"
+    given-names: "Bryan Alexander"
+    affiliation: "Computer Science Research & Development Laboratory (LIDI), Universidad del Azuay"
+  - family-names: "Orellana"
+    given-names: "Marcos"
+    affiliation: "Computer Science Research & Development Laboratory (LIDI), Universidad del Azuay"
+  - family-names: "García-Montero"
+    given-names: "Patricio Santiago"
+    affiliation: "Computer Science Research & Development Laboratory (LIDI), Universidad del Azuay"
+  - family-names: "Zambrano-Martinez"
+    given-names: "Jorge Luis"
+    affiliation: "Computer Science Research & Development Laboratory (LIDI), Universidad del Azuay"
+repository-code: "https://github.com/BAJS2001/YOLO-Vehicle-Detection"
+keywords: [computer vision, YOLO, DBSCAN, parking violations, smart campus]

@@ -1,0 +1,6 @@
+# Per-camera overrides (optional). Leave empty to use config/defaults.yaml.
+# Example: a camera whose slots need a different vehicle-clustering tolerance.
+# clustering:
+#   cars:
+#     dbscan:
+#       eps: 1.45

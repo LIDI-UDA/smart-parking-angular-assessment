@@ -1,0 +1,4 @@
+class,precision,recall,f1,support
+Properly,0.92,0.89,0.9,181
+Irregularly,0.44,0.41,0.43,29
+Improperly,0.55,0.92,0.69,12
